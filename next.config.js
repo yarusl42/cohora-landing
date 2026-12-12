@@ -9,6 +9,7 @@ const withBundleAnalyzer = bundleAnalyzer({
 const nextConfig = {
   reactStrictMode: true,
   experimental: {
+    agentUpgrade: "security",
     optimizePackageImports: ["lucide-react"],
   },
 };
