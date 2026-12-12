@@ -475,7 +475,7 @@ export default function DataProcessingAgreementPage() {
 
         <section className="mb-8 space-y-3">
           <h2 className="text-xl font-semibold">
-            Annex A — Details of Processing
+            Annex A - Details of Processing
           </h2>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
@@ -546,7 +546,7 @@ export default function DataProcessingAgreementPage() {
 
         <section className="mb-8 space-y-3">
           <h2 className="text-xl font-semibold">
-            Annex B — Technical and Organizational Security Measures
+            Annex B - Technical and Organizational Security Measures
           </h2>
           <p>
             The Provider&apos;s implemented security measures shall be
@@ -573,7 +573,7 @@ export default function DataProcessingAgreementPage() {
 
         <section className="mb-8 space-y-3">
           <h2 className="text-xl font-semibold">
-            Annex C — Authorized Subprocessors
+            Annex C - Authorized Subprocessors
           </h2>
           <p>
             The Provider shall identify each authorized Subprocessor that
@@ -627,7 +627,7 @@ export default function DataProcessingAgreementPage() {
 
         <section className="space-y-3">
           <h2 className="text-xl font-semibold">
-            Annex D — Execution and Incorporation
+            Annex D - Execution and Incorporation
           </h2>
           <p>
             This DPA shall become binding only when validly incorporated into an

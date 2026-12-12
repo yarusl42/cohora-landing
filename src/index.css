@@ -584,6 +584,9 @@ h2 {
 .benefits {
   padding: 128px 0;
 }
+.benefit-copy {
+  font-size: 16px;
+}
 .section-intro h2,
 .workflow h2,
 .tutor-copy h2,

@@ -1,8 +1,10 @@
 import {
   ArrowRight,
   BookOpenCheck,
+  CalendarCheck2,
   CalendarDays,
   Check,
+  ClipboardCheck,
   CircleDollarSign,
   Clock3,
   CreditCard,
@@ -22,7 +24,7 @@ const benefits = [
   {
     icon: CircleDollarSign,
     title: "Get paid. Stay on top of your income.",
-    copy: "Create payment requests, track income, and see what is still outstanding — all alongside your lessons.",
+    copy: "Create payment requests, track income, and see what is still outstanding - all alongside your lessons.",
   },
   {
     icon: CalendarDays,
@@ -39,12 +41,22 @@ const benefits = [
     title: "Homework without the back-and-forth.",
     copy: "Assign work, review submissions, and give feedback in one place.",
   },
+  {
+    icon: CalendarCheck2,
+    title: "Let new students book themselves in.",
+    copy: "Share an online booking link so prospective students or parents can choose an available trial-lesson time.",
+  },
+  {
+    icon: ClipboardCheck,
+    title: "Build tests alongside your course content.",
+    copy: "Create, publish, and assign tests from each topic, with results kept alongside learning progress.",
+  },
 ];
 
 const faqs = [
   [
     "Is Cohora really free?",
-    "Yes. Free Tutor is $0 per month and includes up to 25 student places, with the core tools you need to manage students, lessons, homework, payment requests, and income tracking.",
+    "Yes. Free Tutor is $0 per month and includes up to 10 active students, with the core tools you need to manage students, lessons, homework, payment requests, and income tracking.",
   ],
   [
     "Can I accept payments with Stripe or PayPal?",
@@ -60,7 +72,7 @@ const faqs = [
   ],
   [
     "What can my students access?",
-    "Students can use their own workspace to see lessons, homework, submissions, feedback, and the learning information that is relevant to them.",
+    "Students can use their own workspace to see lessons, homework, submissions, feedback, and the learning information that is relevant to them. You can also create a secure parent or guardian portal for one student, choosing which lesson, homework, and payment information to share.",
   ],
   [
     "Can I import my existing students?",
@@ -85,9 +97,9 @@ const structuredData = {
       applicationCategory: "EducationalApplication",
       operatingSystem: "Web",
       description:
-        "Cohora is tutoring management software for independent tutors to manage students, lessons, homework, attendance, and payments.",
+        "Cohora is tutoring management software for independent tutors to manage students, lessons, homework, attendance, payments, online bookings, and parent portals.",
       featureList:
-        "Student management, lesson planning, attendance, homework, payment tracking",
+        "Student management, lesson planning, attendance, homework, payment tracking, online booking, parent portals, test builder, automated lessons",
     },
     {
       "@type": "FAQPage",
@@ -292,7 +304,7 @@ function ProductShowcase() {
                 <b>Review</b>
               </div>
               <div className="feedback-note">
-                Great progress — revisit question 4 before our next lesson.
+                Great progress - revisit question 4 before our next lesson.
               </div>
             </div>
           </article>
@@ -444,7 +456,7 @@ export default function Home() {
             </TrackedLandingLink>
           </div>
           <p className="hero-note">
-            <Check size={15} /> Free for up to 25 students
+            <Check size={15} /> Free for up to 10 active students
           </p>
         </div>
         <div className="hero-product">
@@ -469,8 +481,10 @@ export default function Home() {
               <div className="icon-wrap">
                 <Icon size={21} strokeWidth={1.7} />
               </div>
-              <h3>{title}</h3>
-              <p>{copy}</p>
+              <h3>
+                <b>{title}</b>
+              </h3>
+              <p className="benefit-copy">{copy}</p>
             </article>
           ))}
         </div>
@@ -585,6 +599,14 @@ export default function Home() {
                 <span>
                   <b>Progress they can follow</b>Keep lesson records and
                   feedback accessible.
+                </span>
+              </li>
+              <li>
+                <UsersRound size={18} />{" "}
+                <span>
+                  <b>A secure parent portal when you need it</b>Choose the
+                  lesson, homework, and payment information a parent or guardian
+                  can see for one student.
                 </span>
               </li>
             </ul>
@@ -712,7 +734,9 @@ export default function Home() {
           >
             <span>Start free</span> <ArrowRight size={17} />
           </SignupLink>
-          <small className="final-cta-note">Free for up to 25 students.</small>
+          <small className="final-cta-note">
+            Free for up to 10 active students.
+          </small>
         </div>
       </section>
 
